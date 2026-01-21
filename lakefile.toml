@@ -1,0 +1,20 @@
+name = "Domino"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Domino"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+
+[[require]]
+name = "verso"
+git = "git@github.com:ejgallego/verso.git"
+rev = "bp"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Domino"
