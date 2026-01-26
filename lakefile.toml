@@ -18,3 +18,7 @@ scope = "leanprover-community"
 
 [[lean_lib]]
 name = "Domino"
+
+[[lean_exe]]
+name = "generate-domino"
+root = "Main"
